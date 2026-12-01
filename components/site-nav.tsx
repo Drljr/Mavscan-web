@@ -5,7 +5,7 @@ type SiteNavProps = {
   active?: "home" | "about";
 };
 
-const linkClass = "text-[1rem] leading-[100%] tracking-[-3%] text-[#0F0F10]";
+const linkClass = "text-[1rem] leading-[100%] tracking-[-3%] text-ink";
 
 export function SiteNav({ active = "home" }: SiteNavProps) {
   return (

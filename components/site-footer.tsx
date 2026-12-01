@@ -7,7 +7,7 @@ export function SiteFooter() {
   const displayPhone = contact.phone.replace("+234", "0");
 
   return (
-    <footer className="relative ml-[calc(50%-50vw)] mr-[calc(50%-50vw)] w-screen rounded-t-[32px] bg-[#021728] px-6 pb-10 pt-[70px] text-white md:px-16 md:pb-12 md:pt-[74px]">
+    <footer className="relative ml-[calc(50%-50vw)] mr-[calc(50%-50vw)] w-screen rounded-t-[32px] bg-navy px-6 pb-10 pt-[70px] text-white md:px-16 md:pb-12 md:pt-[74px]">
       <div className="mx-auto flex w-full max-w-[1280px] flex-col gap-12">
         <div className="grid justify-items-center gap-10 md:grid-cols-[1.2fr_1fr] md:justify-items-stretch">
           <div className="flex flex-wrap justify-center gap-10 text-center md:justify-start md:gap-14 lg:gap-16 md:text-left">
@@ -26,20 +26,20 @@ export function SiteFooter() {
               />
             </Link>
 
-            <div className="grid grid-cols-2 gap-6 pt-4 text-[#D6E3F5] sm:gap-9 md:pt-4">
+            <div className="grid grid-cols-2 gap-6 pt-4 text-on-navy-muted sm:gap-9 md:pt-4">
               <div className="space-y-2 text-center md:text-left">
                 <h2 className="text-[1.5rem] font-semibold leading-[100%] tracking-[1%] text-white">
                   Company
                 </h2>
                 <Link
                   href="/about"
-                  className="font-eina01 block text-[1.5rem] font-normal leading-[100%] tracking-[-3%] text-[#94A3B8]"
+                  className="font-eina01 block text-[1.5rem] font-normal leading-[100%] tracking-[-3%] text-muted-light"
                 >
                   About
                 </Link>
                 <a
                   href="#"
-                  className="font-eina01 block text-[1.5rem] font-normal leading-[100%] tracking-[-3%] text-[#94A3B8]"
+                  className="font-eina01 block text-[1.5rem] font-normal leading-[100%] tracking-[-3%] text-muted-light"
                 >
                   Blog
                 </a>
@@ -50,19 +50,19 @@ export function SiteFooter() {
                 </h2>
                 <a
                   href="#"
-                  className="font-eina01 block text-[1.5rem] font-normal leading-[100%] tracking-[-3%] text-[#94A3B8]"
+                  className="font-eina01 block text-[1.5rem] font-normal leading-[100%] tracking-[-3%] text-muted-light"
                 >
                   Privacy Policy
                 </a>
                 <a
                   href="#"
-                  className="font-eina01 block text-[1.5rem] font-normal leading-[100%] tracking-[-3%] text-[#94A3B8]"
+                  className="font-eina01 block text-[1.5rem] font-normal leading-[100%] tracking-[-3%] text-muted-light"
                 >
                   Terms of Use
                 </a>
                 <a
                   href="#"
-                  className="font-eina01 block text-[1.5rem] font-normal leading-[100%] tracking-[-3%] text-[#94A3B8]"
+                  className="font-eina01 block text-[1.5rem] font-normal leading-[100%] tracking-[-3%] text-muted-light"
                 >
                   Enterprise
                 </a>
@@ -71,7 +71,7 @@ export function SiteFooter() {
           </div>
 
           <div className="mx-auto flex max-w-[430px] flex-col items-center justify-self-start pb-[50px] text-center md:mx-0 md:items-end md:justify-self-end md:pb-[120px] md:text-right">
-            <div className="mb-5 flex items-center justify-center gap-5 text-[#F5F9FF] md:justify-end">
+            <div className="mb-5 flex items-center justify-center gap-5 text-on-navy md:justify-end">
               <a
                 href="https://www.linkedin.com/company/mavscan"
                 aria-label="LinkedIn"
@@ -87,15 +87,15 @@ export function SiteFooter() {
                 </svg>
               </a>
             </div>
-            <p className="max-w-[359px] text-center text-[1.5rem] font-normal leading-[100%] tracking-[-3%] text-white md:text-right">
+            <address className="max-w-[359px] not-italic text-center text-[1.5rem] font-normal leading-[100%] tracking-[-3%] text-white md:text-right">
               {contact.address}
-              <a href={`mailto:${contact.email}`} className="mt-6 block text-[#F5F9FF]">
+              <a href={`mailto:${contact.email}`} className="mt-6 block text-on-navy">
                 {contact.email}
               </a>
-              <a href={`tel:${contact.phone}`} className="mt-4 block text-[#F5F9FF]">
+              <a href={`tel:${contact.phone}`} className="mt-4 block text-on-navy">
                 {displayPhone}
               </a>
-            </p>
+            </address>
           </div>
         </div>
 

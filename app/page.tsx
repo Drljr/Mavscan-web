@@ -49,16 +49,16 @@ export default function Home() {
         <SiteNav active="home" />
 
         <section className="flex flex-col items-center text-center">
-          <h1 className="max-w-[660px] text-[2.625rem] font-bold leading-[108%] tracking-[0%] text-[#0F0F10] sm:text-[3.5rem] lg:text-[4.375rem]">
+          <h1 className="max-w-[660px] text-[2.625rem] font-bold leading-[108%] tracking-[0%] text-ink sm:text-[3.5rem] lg:text-[4.375rem]">
             <span className="block">Scan Smart</span>
             <span className="block">Buy Confident</span>
           </h1>
-          <p className="mt-[13px] max-w-[479px] text-[1.125rem] font-normal leading-[144%] tracking-[-1.5%] text-[#64748B] sm:text-[1.25rem] lg:text-[1.375rem]">
+          <p className="mt-[13px] max-w-[479px] text-[1.125rem] font-normal leading-[144%] tracking-[-1.5%] text-muted sm:text-[1.25rem] lg:text-[1.375rem]">
             Verify the authenticity of cosmetics, wellness products and beverages in seconds
           </p>
 
           {/* <StoreButtons className="mt-[31px]" /> */}
-          <JoinWaitlistButton className="mt-[31px] inline-flex min-h-[48px] items-center justify-center rounded-[12px] bg-[#0F0F10] px-[32px] text-[1rem] font-bold text-white">
+          <JoinWaitlistButton className="mt-[31px] inline-flex min-h-[48px] items-center justify-center rounded-[12px] bg-ink px-[32px] text-[1rem] font-bold text-white">
             Join waitlist
           </JoinWaitlistButton>
         </section>
@@ -66,7 +66,7 @@ export default function Home() {
         <CategoriesMarquee />
 
         <section id="how-it-works" className="mx-auto w-full max-w-[1180px] rounded-[32px] px-4 py-12 sm:px-6 md:px-10 md:py-16 scroll-mt-24">
-          <h2 className="text-center text-[2.375rem] font-semibold leading-[108%] tracking-[0%] text-[#0F0F10] sm:text-[3rem] lg:text-[3.75rem]">
+          <h2 className="text-center text-[2.375rem] font-semibold leading-[108%] tracking-[0%] text-ink sm:text-[3rem] lg:text-[3.75rem]">
             How it Works
           </h2>
 
@@ -110,11 +110,11 @@ export default function Home() {
                 </ViewfinderFrame>
 
                 <div className="mx-auto flex max-w-[544px] flex-col">
-                  <div className="mb-[40.5px] h-[48px] w-[39px] bg-[#FF5151]" />
-                  <h3 className="align-middle text-[1.875rem] font-semibold leading-[116%] tracking-[0%] text-[#0F0F10] sm:text-[2.125rem] lg:text-[2.5rem]">
+                  <div className="mb-[40.5px] h-[48px] w-[39px] bg-accent-red" />
+                  <h3 className="align-middle text-[1.875rem] font-semibold leading-[116%] tracking-[0%] text-ink sm:text-[2.125rem] lg:text-[2.5rem]">
                     {step.title}
                   </h3>
-                  <p className="mt-[15px] max-w-[529px] text-[1.125rem] font-normal leading-[144%] tracking-[-1.5%] text-[#64748B] sm:text-[1.25rem] lg:text-[1.5rem]">
+                  <p className="mt-[15px] max-w-[529px] text-[1.125rem] font-normal leading-[144%] tracking-[-1.5%] text-muted sm:text-[1.25rem] lg:text-[1.5rem]">
                     {step.description}
                   </p>
                 </div>
@@ -123,10 +123,10 @@ export default function Home() {
           </div>
         </section>
 
-        <section className="relative ml-[calc(50%-50vw)] mr-[calc(50%-50vw)] mb-10 mt-20 flex h-auto min-h-[620px] w-screen items-center overflow-visible rounded-[36px] bg-[#001B3D] py-16 sm:mb-12 sm:mt-24 lg:mb-16 lg:mt-36 lg:h-[800px] lg:min-h-0 lg:py-0">
+        <section className="relative ml-[calc(50%-50vw)] mr-[calc(50%-50vw)] mb-10 mt-20 flex h-auto min-h-[620px] w-screen items-center overflow-visible rounded-[36px] bg-navy-deep py-16 sm:mb-12 sm:mt-24 lg:mb-16 lg:mt-36 lg:h-[800px] lg:min-h-0 lg:py-0">
           <div className="mx-auto w-full max-w-[1440px] px-4 sm:px-6 md:px-10">
             <div className="grid items-stretch justify-center gap-6 md:grid-cols-2 lg:-my-28 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,1fr)] lg:gap-8 xl:-my-36 xl:grid-cols-[580px_580px] 2xl:-my-48 2xl:grid-cols-[700px_700px]">
-              <article className="rounded-[28px] bg-[#1E90FF] px-6 py-10 text-white sm:px-7 md:px-8 md:py-12 lg:px-10 lg:pt-[79px]">
+              <article className="rounded-[28px] bg-azure px-6 py-10 text-white sm:px-7 md:px-8 md:py-12 lg:px-10 lg:pt-[79px]">
                 <h2 className="text-[3.625rem] font-bold leading-[83%] tracking-[0%] sm:text-[4.625rem] lg:text-[6.25rem]">
                   <span className="block">Why</span>
                   <span className="block">Mavscan</span>
@@ -135,7 +135,7 @@ export default function Home() {
                 <ul className="mt-10 space-y-6 sm:mt-12 lg:mt-[58px] lg:space-y-[40px]">
                   {whyMavscanPoints.map((point) => (
                     <li key={point} className="flex items-start gap-4 text-[1.375rem] font-semibold leading-[130%] tracking-[0%] sm:text-[1.6875rem] lg:gap-[40px] lg:text-[2.1875rem] lg:leading-[3.25rem]">
-                      <span className="inline-flex h-[30px] w-[30px] shrink-0 items-center justify-center self-center rounded-full bg-white/90 text-[#1E90FF] lg:h-[36px] lg:w-[36px]">
+                      <span className="inline-flex h-[30px] w-[30px] shrink-0 items-center justify-center self-center rounded-full bg-white/90 text-azure lg:h-[36px] lg:w-[36px]">
                         <svg
                           viewBox="0 0 16 16"
                           className="h-4 w-4"
@@ -175,17 +175,17 @@ export default function Home() {
 
         <section className="mx-auto grid w-full max-w-[1350px] items-center gap-12 lg:gap-10 py-16 md:grid-cols-2 md:py-[120px]">
           <div className="flex flex-col items-center text-center md:items-start md:text-left">
-            <h2 className="max-w-[620px] text-[2rem] font-bold leading-[108%] tracking-[0%] text-[#0F0F10] sm:text-[3.25rem] md:text-[2.625rem]">
+            <h2 className="max-w-[620px] text-[2rem] font-bold leading-[108%] tracking-[0%] text-ink sm:text-[3.25rem] md:text-[2.625rem]">
               Ready to Scan Your <span className="lg:block">First Product?</span>
             </h2>
-            <p className="mt-[25px] text-[1.25rem] font-normal leading-[144%] tracking-[-1.5%] text-[#64748B] md:text-[1.375rem]">
+            <p className="mt-[25px] text-[1.25rem] font-normal leading-[144%] tracking-[-1.5%] text-muted md:text-[1.375rem]">
               Download Mavscan for Free
             </p>
             <StoreButtons className="mt-[27px]" />
           </div>
 
           <div className="relative -mb-14 flex items-center justify-center overflow-visible sm:-mb-20 md:mb-0">
-            <div className="relative h-[min(72vw,360px)] w-[min(72vw,360px)] overflow-visible rounded-[30px] bg-[#008AFF1A] sm:h-[400px] sm:w-[400px] md:h-[400px] md:w-[400px] lg:h-[521px] lg:w-[521px]">
+            <div className="relative h-[min(72vw,360px)] w-[min(72vw,360px)] overflow-visible rounded-[30px] bg-brand/10 sm:h-[400px] sm:w-[400px] md:h-[400px] md:w-[400px] lg:h-[521px] lg:w-[521px]">
               <Image
                 src="/asset/Layer%201.png"
                 alt="Mavscan app preview"
