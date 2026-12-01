@@ -17,8 +17,8 @@ export const valuesCards = [
   {
     title: "Embrace Change",
     description: "We challenge outdated norms and push for better consumer awareness.",
-    bgClass: "bg-[#DBEFFF]",
-    titleClass: "text-[#1E3A5F]",
+    bgClass: "bg-value-blue",
+    titleClass: "text-value-blue-ink",
     descriptionMaxWClass:
       "max-w-[220px] sm:max-w-[250px] lg:max-w-[300px] xl:max-w-[340px] 2xl:max-w-[417px]",
     imageSrc: aboutAssets.valueEmbraceChange,
@@ -27,8 +27,8 @@ export const valuesCards = [
     title: "Collaboration",
     description:
       "We believe solving major problems requires people, communities, and technology working together.",
-    bgClass: "bg-[#FFE1F5]",
-    titleClass: "text-[#4A1942]",
+    bgClass: "bg-value-pink",
+    titleClass: "text-value-pink-ink",
     descriptionMaxWClass:
       "max-w-[290px] sm:max-w-[325px] lg:max-w-[390px] xl:max-w-[460px] 2xl:max-w-[557px]",
     imageSrc: aboutAssets.valueCollaboration,
@@ -36,8 +36,8 @@ export const valuesCards = [
   {
     title: "Create Impact",
     description: "Everything we build is designed to make a meaningful difference in everyday lives.",
-    bgClass: "bg-[#D6FEE9]",
-    titleClass: "text-[#1B4332]",
+    bgClass: "bg-value-green",
+    titleClass: "text-value-green-ink",
     descriptionMaxWClass:
       "max-w-[240px] sm:max-w-[270px] lg:max-w-[320px] xl:max-w-[376px] 2xl:max-w-[458px]",
     imageSrc: aboutAssets.valueCreateImpact,

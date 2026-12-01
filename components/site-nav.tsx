@@ -5,7 +5,7 @@ type SiteNavProps = {
   active?: "home" | "about";
 };
 
-const linkClass = "text-[16px] leading-[100%] tracking-[-3%] text-[#0F0F10]";
+const linkClass = "text-[1rem] leading-[100%] tracking-[-3%] text-ink";
 
 export function SiteNav({ active = "home" }: SiteNavProps) {
   return (
@@ -19,7 +19,6 @@ export function SiteNav({ active = "home" }: SiteNavProps) {
           alt="Mavscan"
           width={120}
           height={120}
-          preload
         />
       </Link>
       <div className="flex items-center gap-[24px]">

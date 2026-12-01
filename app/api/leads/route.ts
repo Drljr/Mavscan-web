@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import { getLeadsApiUrl } from "@/lib/api-url";
+import { siteConfig } from "@/lib/site";
 
 // Render free tier can take ~30s+ to wake from a cold start.
 const BACKEND_TIMEOUT_MS = 45_000;
@@ -9,11 +10,30 @@ const REQUIRED_FIELDS = [
   ["email", "Email"],
   ["country", "Country"],
 ] as const;
+const OPTIONAL_FIELDS = ["phone", "city", "_honeypot"] as const;
+
+// Same-site requests from the waitlist form always send Origin on POST. Allow the
+// deployment's own host (covers previews and local dev) and the canonical site URL.
+function isAllowedOrigin(request: Request): boolean {
+  const origin = request.headers.get("origin");
+  if (!origin) return true; // Non-browser clients; an Origin check only stops cross-site browsers.
+
+  let originHost: string;
+  try {
+    originHost = new URL(origin).host;
+  } catch {
+    return false;
+  }
+
+  return originHost === new URL(request.url).host || originHost === new URL(siteConfig.url).host;
+}
 
 function getClientIp(request: Request): string | null {
+  // The first x-forwarded-for entry is client-controlled. The last one was added by the
+  // proxy in front of us (Vercel replaces the header with a single trusted entry).
   const forwarded = request.headers.get("x-forwarded-for");
   if (forwarded) {
-    return forwarded.split(",")[0]?.trim() ?? null;
+    return forwarded.split(",").at(-1)?.trim() || null;
   }
 
   return request.headers.get("x-real-ip");
@@ -24,6 +44,10 @@ function errorResponse(status: number, message: string) {
 }
 
 export async function POST(request: Request) {
+  if (!isAllowedOrigin(request)) {
+    return errorResponse(403, "Forbidden.");
+  }
+
   const backendUrl = getLeadsApiUrl();
   if (!backendUrl) {
     console.error("[api/leads] API_URL is not set");
@@ -59,6 +83,15 @@ export async function POST(request: Request) {
     return NextResponse.json({ success: false, message: "Invalid input", errors }, { status: 400 });
   }
 
+  // Forward only known fields, never the raw body.
+  const lead: Record<string, string> = {};
+  for (const [key] of REQUIRED_FIELDS) {
+    lead[key] = fields[key] as string;
+  }
+  for (const key of OPTIONAL_FIELDS) {
+    if (typeof fields[key] === "string") lead[key] = fields[key];
+  }
+
   const clientIp = getClientIp(request);
   const headers: Record<string, string> = {
     "Content-Type": "application/json",
@@ -75,7 +108,7 @@ export async function POST(request: Request) {
     backendResponse = await fetch(backendUrl, {
       method: "POST",
       headers,
-      body,
+      body: JSON.stringify(lead),
       signal: AbortSignal.timeout(BACKEND_TIMEOUT_MS),
     });
   } catch (err) {
