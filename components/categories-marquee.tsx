@@ -10,7 +10,16 @@ const categories = [
 
 type Category = (typeof categories)[number];
 
-function CategoryCard({ item, hidden }: { item: Category; hidden?: boolean }) {
+function CategoryCard({
+  item,
+  hidden,
+  isLcp,
+}: {
+  item: Category;
+  hidden?: boolean;
+  /** The first visible card is the home page's LCP image, so it must not be lazy-loaded. */
+  isLcp?: boolean;
+}) {
   return (
     <article
       aria-hidden={hidden || undefined}
@@ -21,6 +30,8 @@ function CategoryCard({ item, hidden }: { item: Category; hidden?: boolean }) {
         alt={item.name}
         fill
         draggable={false}
+        loading={isLcp ? "eager" : undefined}
+        fetchPriority={isLcp ? "high" : undefined}
         sizes="(min-width: 1536px) 583px, (min-width: 1280px) 520px, (min-width: 1024px) 480px, (min-width: 768px) 400px, (min-width: 640px) 320px, 280px"
         className="object-cover object-center select-none"
       />
@@ -40,8 +51,8 @@ export function CategoriesMarquee() {
         <CategoryCard key={`clone-${item.name}`} item={item} hidden />
       ))}
     >
-      {categories.map((item) => (
-        <CategoryCard key={item.name} item={item} />
+      {categories.map((item, index) => (
+        <CategoryCard key={item.name} item={item} isLcp={index === 0} />
       ))}
     </Marquee>
   );

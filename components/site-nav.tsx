@@ -19,7 +19,6 @@ export function SiteNav({ active = "home" }: SiteNavProps) {
           alt="Mavscan"
           width={120}
           height={120}
-          preload
         />
       </Link>
       <div className="flex items-center gap-[24px]">
