@@ -32,9 +32,9 @@ type LeadApiResponse = {
 };
 
 const labelClass =
-  "block text-left text-[14px] font-normal leading-[100%] text-[#7C7C7C] md:text-[15px] lg:text-[18px]";
+  "block text-left text-[0.875rem] font-normal leading-[100%] text-[#7C7C7C] md:text-[0.9375rem] lg:text-[1.125rem]";
 const inputClass =
-  "waitlist-input h-[48px] w-full rounded-[12px] bg-[#F5F5F5] px-4 text-[16px] font-semibold leading-[100%] text-[#05120A] outline-none placeholder:font-normal placeholder:text-[#A6A8AE] focus:ring-2 focus:ring-[#1E90FF]/30 md:h-[52px] md:text-[17px] lg:h-[65px] lg:text-[21px]";
+  "waitlist-input min-h-[48px] w-full rounded-[12px] bg-[#F5F5F5] px-4 text-[1rem] font-semibold leading-[100%] text-[#05120A] outline-none placeholder:font-normal placeholder:text-[#A6A8AE] focus:ring-2 focus:ring-[#1E90FF]/30 md:min-h-[52px] md:text-[1.0625rem] lg:min-h-[65px] lg:text-[1.3125rem]";
 
 /** Mounted only while open; the native <dialog> handles focus trapping, Esc, and focus return. */
 export function WaitlistModal({ onClose }: WaitlistModalProps) {
@@ -166,7 +166,7 @@ export function WaitlistModal({ onClose }: WaitlistModalProps) {
             />
             <h2
               id={titleId}
-              className="mt-3 text-[20px] font-medium leading-[100%] text-[#05120A] md:text-[24px] lg:mt-[12px] lg:text-[32px]"
+              className="mt-3 text-[1.25rem] font-medium leading-[100%] text-[#05120A] md:text-[1.5rem] lg:mt-[12px] lg:text-[2rem]"
             >
               Get Early Access
             </h2>
@@ -198,17 +198,17 @@ export function WaitlistModal({ onClose }: WaitlistModalProps) {
 
             <h2
               id={titleId}
-              className="mt-6 text-[20px] font-semibold leading-[120%] text-[#05120A] md:text-[24px] lg:text-[28px]"
+              className="mt-6 text-[1.25rem] font-semibold leading-[120%] text-[#05120A] md:text-[1.5rem] lg:text-[1.75rem]"
             >
               You&apos;re on the list!
             </h2>
-            <p className="mt-2 max-w-[320px] text-[14px] leading-[150%] text-[#7C7C7C] md:text-[16px]">
+            <p className="mt-2 max-w-[320px] text-[0.875rem] leading-[150%] text-[#7C7C7C] md:text-[1rem]">
               Thanks for your interest. We will be sending out further communications soon.
             </p>
 
             <button
               type="button"
-              className="mt-8 flex h-[48px] w-full items-center justify-center rounded-[12px] bg-[#008AFF] text-[16px] font-semibold text-white transition hover:bg-[#0078E6] md:mt-10 lg:h-[60px] lg:text-[18px]"
+              className="mt-8 flex min-h-[48px] w-full items-center justify-center rounded-[12px] bg-[#008AFF] text-[1rem] font-semibold text-white transition hover:bg-[#0078E6] md:mt-10 lg:min-h-[60px] lg:text-[1.125rem]"
               onClick={close}
             >
               Close
@@ -282,7 +282,7 @@ export function WaitlistModal({ onClose }: WaitlistModalProps) {
                 value={form.phone}
                 onChange={(event) => updateField("phone", event.target.value)}
               />
-              <p id="waitlist-phone-hint" className="text-[12px] leading-[130%] text-[#A6A8AE] md:text-[13px]">
+              <p id="waitlist-phone-hint" className="text-[0.75rem] leading-[130%] text-[#A6A8AE] md:text-[0.8125rem]">
                 Include country code (E.164), e.g. +2348012345678
               </p>
             </div>
@@ -324,7 +324,7 @@ export function WaitlistModal({ onClose }: WaitlistModalProps) {
               <ul
                 id={errorsId}
                 role="alert"
-                className="space-y-1 rounded-[12px] bg-[#FEE2E2] px-4 py-3 text-left text-[13px] text-[#B91C1C]"
+                className="space-y-1 rounded-[12px] bg-[#FEE2E2] px-4 py-3 text-left text-[0.8125rem] text-[#B91C1C]"
               >
                 {errors.map((error, index) => (
                   <li key={index}>{error}</li>
@@ -336,7 +336,7 @@ export function WaitlistModal({ onClose }: WaitlistModalProps) {
               type="submit"
               disabled={isSubmitting}
               aria-busy={isSubmitting}
-              className="mt-8 flex h-[48px] w-full items-center justify-center gap-3 rounded-[12px] bg-[#008AFF] text-[16px] font-semibold leading-[100%] text-white transition hover:bg-[#0078E6] disabled:cursor-not-allowed disabled:opacity-60 md:mt-9 md:h-[52px] lg:mt-[53px] lg:h-[60px] lg:text-[18px]"
+              className="mt-8 flex min-h-[48px] w-full items-center justify-center gap-3 rounded-[12px] bg-[#008AFF] text-[1rem] font-semibold leading-[100%] text-white transition hover:bg-[#0078E6] disabled:cursor-not-allowed disabled:opacity-60 md:mt-9 md:min-h-[52px] lg:mt-[53px] lg:min-h-[60px] lg:text-[1.125rem]"
             >
               {isSubmitting && (
                 <svg

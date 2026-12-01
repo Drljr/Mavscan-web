@@ -28,41 +28,41 @@ export function SiteFooter() {
 
             <div className="grid grid-cols-2 gap-6 pt-4 text-[#D6E3F5] sm:gap-9 md:pt-4">
               <div className="space-y-2 text-center md:text-left">
-                <h2 className="text-[24px] font-semibold leading-[100%] tracking-[1%] text-white">
+                <h2 className="text-[1.5rem] font-semibold leading-[100%] tracking-[1%] text-white">
                   Company
                 </h2>
                 <Link
                   href="/about"
-                  className="font-eina01 block text-[24px] font-normal leading-[100%] tracking-[-3%] text-[#94A3B8]"
+                  className="font-eina01 block text-[1.5rem] font-normal leading-[100%] tracking-[-3%] text-[#94A3B8]"
                 >
                   About
                 </Link>
                 <a
                   href="#"
-                  className="font-eina01 block text-[24px] font-normal leading-[100%] tracking-[-3%] text-[#94A3B8]"
+                  className="font-eina01 block text-[1.5rem] font-normal leading-[100%] tracking-[-3%] text-[#94A3B8]"
                 >
                   Blog
                 </a>
               </div>
               <div className="space-y-2 text-center md:text-left">
-                <h2 className="text-[24px] font-semibold leading-[100%] tracking-[1%] text-white">
+                <h2 className="text-[1.5rem] font-semibold leading-[100%] tracking-[1%] text-white">
                   Legal
                 </h2>
                 <a
                   href="#"
-                  className="font-eina01 block text-[24px] font-normal leading-[100%] tracking-[-3%] text-[#94A3B8]"
+                  className="font-eina01 block text-[1.5rem] font-normal leading-[100%] tracking-[-3%] text-[#94A3B8]"
                 >
                   Privacy Policy
                 </a>
                 <a
                   href="#"
-                  className="font-eina01 block text-[24px] font-normal leading-[100%] tracking-[-3%] text-[#94A3B8]"
+                  className="font-eina01 block text-[1.5rem] font-normal leading-[100%] tracking-[-3%] text-[#94A3B8]"
                 >
                   Terms of Use
                 </a>
                 <a
                   href="#"
-                  className="font-eina01 block text-[24px] font-normal leading-[100%] tracking-[-3%] text-[#94A3B8]"
+                  className="font-eina01 block text-[1.5rem] font-normal leading-[100%] tracking-[-3%] text-[#94A3B8]"
                 >
                   Enterprise
                 </a>
@@ -87,7 +87,7 @@ export function SiteFooter() {
                 </svg>
               </a>
             </div>
-            <p className="max-w-[359px] text-center text-[24px] font-normal leading-[100%] tracking-[-3%] text-white md:text-right">
+            <p className="max-w-[359px] text-center text-[1.5rem] font-normal leading-[100%] tracking-[-3%] text-white md:text-right">
               {contact.address}
               <a href={`mailto:${contact.email}`} className="mt-6 block text-[#F5F9FF]">
                 {contact.email}

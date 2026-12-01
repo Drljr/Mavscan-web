@@ -54,7 +54,7 @@ const missionXlImageHeightPx = missionXlSectionHeightPx + missionImageOverflowPx
 
 /** Body copy scale: design size at 2xl, steps down per breakpoint */
 const bodyText =
-  "text-[16px] leading-[144%] tracking-[-1.5%] sm:text-[18px] md:text-[20px] lg:text-[22px] xl:text-[23px] 2xl:text-[24px]";
+  "text-[1rem] leading-[144%] tracking-[-1.5%] sm:text-[1.125rem] md:text-[1.25rem] lg:text-[1.375rem] xl:text-[1.4375rem] 2xl:text-[1.5rem]";
 
 export default function AboutPage() {
   const teamRowOne = teamMembers.slice(0, 3);
@@ -68,7 +68,7 @@ export default function AboutPage() {
         {/* Origin story */}
         <section className="mx-auto grid w-full items-center gap-10 py-8 md:grid-cols-2 md:gap-16 md:py-16 lg:gap-12 xl:gap-14 2xl:gap-[58px]">
           <div className="flex flex-col gap-[30px]">
-            <h1 className="max-w-[875px] text-[32px] font-bold leading-[108%] tracking-[0%] text-[#0F0F10] sm:text-[42px] md:text-[46px] lg:text-[50px] xl:text-[52px] 2xl:text-[55px]">
+            <h1 className="max-w-[875px] text-[2rem] font-bold leading-[108%] tracking-[0%] text-[#0F0F10] sm:text-[2.625rem] md:text-[2.875rem] lg:text-[3.125rem] xl:text-[3.25rem] 2xl:text-[3.4375rem]">
               We did not start MAVSCAN because it was trendy.
             </h1>
             <p className={`font-medium text-[#64748B] ${bodyText}`}>
@@ -140,19 +140,19 @@ export default function AboutPage() {
 
             <div className="flex flex-col justify-center gap-12 px-0 py-4 text-white md:min-h-[var(--mission-section-h-md)] md:py-6 lg:min-h-[var(--mission-section-h-lg)] lg:gap-16 lg:py-8 xl:min-h-[var(--mission-section-h-xl)] xl:gap-20 xl:py-10 2xl:min-h-[var(--mission-section-h)] 2xl:gap-[89px] 2xl:py-12">
               <div className="max-w-[716px]">
-                <h2 className="text-[28px] font-semibold leading-[115%] tracking-[0%] lg:text-[32px] xl:text-[34px] 2xl:text-[36px]">
+                <h2 className="text-[1.75rem] font-semibold leading-[115%] tracking-[0%] lg:text-[2rem] xl:text-[2.125rem] 2xl:text-[2.25rem]">
                   Our Mission
                 </h2>
-                <p className="mt-4 text-[16px] font-normal leading-[144%] tracking-[-1.5%] text-[#FFFFFF] sm:text-[18px] md:text-[20px] lg:text-[24px] xl:text-[26px] 2xl:text-[28px]">
+                <p className="mt-4 text-[1rem] font-normal leading-[144%] tracking-[-1.5%] text-[#FFFFFF] sm:text-[1.125rem] md:text-[1.25rem] lg:text-[1.5rem] xl:text-[1.625rem] 2xl:text-[1.75rem]">
                   To improve the wellbeing and standard of living of everyday people by reducing
                   the impact counterfeit products have on society.
                 </p>
               </div>
               <div className="max-w-[772px]">
-                <h2 className="text-[28px] font-semibold leading-[115%] tracking-[0%] lg:text-[32px] xl:text-[34px] 2xl:text-[36px]">
+                <h2 className="text-[1.75rem] font-semibold leading-[115%] tracking-[0%] lg:text-[2rem] xl:text-[2.125rem] 2xl:text-[2.25rem]">
                   Our Vision
                 </h2>
-                <p className="mt-4 text-[16px] font-normal leading-[144%] tracking-[-1.5%] text-[#FFFFFF] sm:text-[18px] md:text-[20px] lg:text-[24px] xl:text-[26px] 2xl:text-[28px]">
+                <p className="mt-4 text-[1rem] font-normal leading-[144%] tracking-[-1.5%] text-[#FFFFFF] sm:text-[1.125rem] md:text-[1.25rem] lg:text-[1.5rem] xl:text-[1.625rem] 2xl:text-[1.75rem]">
                   In the next five years, we see{" "}
                   <strong className="font-semibold text-white">MAVSCAN</strong> becoming part of
                   everyday consumer life, a trusted companion people use whenever they want to
@@ -167,7 +167,7 @@ export default function AboutPage() {
 
         {/* Our Values */}
         <section className="mx-auto w-full py-8 md:py-16 lg:py-20 xl:py-24 2xl:py-28">
-          <h2 className="text-center text-[38px] font-bold leading-[108%] tracking-[0%] text-[#0F0F10] sm:text-[48px] lg:text-[52px] xl:text-[54px] 2xl:text-[56px]">
+          <h2 className="text-center text-[2.375rem] font-bold leading-[108%] tracking-[0%] text-[#0F0F10] sm:text-[3rem] lg:text-[3.25rem] xl:text-[3.375rem] 2xl:text-[3.5rem]">
             Our Values
           </h2>
           <div className="mt-10 lg:mt-12 xl:mt-[52px] 2xl:mt-14">
@@ -177,10 +177,10 @@ export default function AboutPage() {
 
         {/* Meet the Team */}
         <section className="mx-auto w-full py-8 md:py-16 lg:max-w-[1100px] xl:max-w-[1260px] 2xl:max-w-[1420px]">
-          <h2 className="text-center text-[38px] font-bold leading-[108%] tracking-[0%] text-[#0F0F10] sm:text-[48px] lg:text-[52px] xl:text-[54px] 2xl:text-[56px]">
+          <h2 className="text-center text-[2.375rem] font-bold leading-[108%] tracking-[0%] text-[#0F0F10] sm:text-[3rem] lg:text-[3.25rem] xl:text-[3.375rem] 2xl:text-[3.5rem]">
             Meet the Team
           </h2>
-          <p className="mx-auto mt-[20px] max-w-[640px] text-center text-[16px] font-normal leading-[144%] tracking-[-1.5%] text-[#64748B] sm:text-[18px] lg:text-[19px] 2xl:text-[20px]">
+          <p className="mx-auto mt-[20px] max-w-[640px] text-center text-[1rem] font-normal leading-[144%] tracking-[-1.5%] text-[#64748B] sm:text-[1.125rem] lg:text-[1.1875rem] 2xl:text-[1.25rem]">
             A passionate team driven by one shared goal: helping people make safer and smarter
             product decisions.
           </p>
@@ -208,14 +208,14 @@ export default function AboutPage() {
         {/* Join the Movement */}
         <section className="mx-auto grid w-full items-center gap-10 py-8 md:grid-cols-2 md:gap-16 md:py-16 lg:gap-16 xl:gap-24 2xl:gap-[116px]">
           <div className="flex flex-col items-center text-center md:items-start md:text-left">
-            <h2 className="text-[32px] font-bold leading-[108%] tracking-[0%] text-[#0F0F10] sm:text-[42px] md:text-[46px] lg:text-[50px] xl:text-[52px] 2xl:text-[55px]">
+            <h2 className="text-[2rem] font-bold leading-[108%] tracking-[0%] text-[#0F0F10] sm:text-[2.625rem] md:text-[2.875rem] lg:text-[3.125rem] xl:text-[3.25rem] 2xl:text-[3.4375rem]">
               Join The Movement
             </h2>
             <p className={`mx-auto mt-[14px] max-w-[673px] font-medium text-[#64748B] md:mx-0 ${bodyText}`}>
               The future of consumer safety starts with awareness. Be among the first to
               experience MAVSCAN and help shape a smarter, more informed marketplace for everyone.
             </p>
-            <JoinWaitlistButton className="mt-[35px] inline-flex h-[56px] w-fit items-center justify-center rounded-[15px] bg-[#0F0F10] px-8 text-[16px] font-bold text-white">
+            <JoinWaitlistButton className="mt-[35px] inline-flex min-h-[56px] w-fit items-center justify-center rounded-[15px] bg-[#0F0F10] px-8 text-[1rem] font-bold text-white">
               Join the Waitlist
             </JoinWaitlistButton>
           </div>
@@ -250,7 +250,7 @@ function TeamCard({ name, imageSrc }: { name: string; imageSrc: string }) {
         className="object-cover"
       />
       <div className="absolute inset-0 bg-gradient-to-b from-transparent from-40% to-[#1a1a1a]/90" />
-      <p className="absolute bottom-6 left-0 right-0 text-center text-[18px] font-semibold text-white sm:text-[20px]">
+      <p className="absolute bottom-6 left-0 right-0 text-center text-[1.125rem] font-semibold text-white sm:text-[1.25rem]">
         {name}
       </p>
     </article>

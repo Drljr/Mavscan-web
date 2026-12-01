@@ -35,7 +35,7 @@ function CategoryCard({
         sizes="(min-width: 1536px) 583px, (min-width: 1280px) 520px, (min-width: 1024px) 480px, (min-width: 768px) 400px, (min-width: 640px) 320px, 280px"
         className="object-cover object-center select-none"
       />
-      <div className="absolute bottom-[20px] left-[20px] right-[20px] text-center text-[18px] font-normal leading-[100%] tracking-[-3%] text-white sm:text-[20px]">
+      <div className="absolute bottom-[20px] left-[20px] right-[20px] text-center text-[1.125rem] font-normal leading-[100%] tracking-[-3%] text-white sm:text-[1.25rem]">
         {item.name}
       </div>
     </article>

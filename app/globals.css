@@ -17,6 +17,19 @@ body {
   font-family: var(--font-outfit), Arial, Helvetica, sans-serif;
 }
 
+@layer base {
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  p,
+  li {
+    text-wrap: pretty;
+  }
+}
+
 /* Footer links (About, Blog, Privacy Policy, Terms of Use, Enterprise) use Eina 01. */
 .font-eina01 {
   font-family: "Eina 01", var(--font-outfit), Arial, Helvetica, sans-serif;
